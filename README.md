@@ -78,3 +78,55 @@ SDSA/
 ├── .gitignore
 └── README.md
 
+```
+
+## Data Processing Methodology
+
+### Data Ingestion
+Imported orbital datasets, handled nonstandard encodings, and converted files into Parquet format.
+
+### Data Cleaning
+Processed missing values, removed duplicate records, standardized dates, and validated orbital parameters.
+
+### Data Integration
+Combined satellite catalogs, orbital trajectories, conjunction events, and historical debris records.
+
+### Feature Engineering
+Generated altitude bands, debris indicators, conjunction frequencies, minimum separation distances, average relative speeds, historical altitude changes, and monitoring priority classifications.
+
+### MySQL Integration
+Stored processed analytical datasets in MySQL using SQLAlchemy and PyMySQL.
+
+## Key Findings
+
+- The 400–500 km altitude band contained approximately 13,276 cataloged objects.
+- Debris represented more than 80% of the analyzed objects in the 700–800 km and 800–900 km bands.
+- Conjunction encounter frequencies differed substantially across objects.
+- Satellite monitoring categories included priority, elevated, routine, and no conjunction data.
+
+## Limitations
+
+Orbital congestion is not equivalent to collision probability. Monitoring priority is a screening indicator, not a prediction of future collisions. Historical altitude anomalies require further validation.
+
+## Local Setup
+
+Create a Python virtual environment:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Install dependencies:
+
+```bash
+pip install pandas numpy pyarrow sqlalchemy pymysql
+```
+
+The original datasets are not included in this repository. Supply the required datasets locally before running the processing scripts.
+
+## Author
+
+Nitish Rathod
+
+B.Tech Computer Science and Engineering (Data Science)
