@@ -23,6 +23,9 @@ def test_connection():
         result = connection.execute(text("SELECT DATABASE()"))
         print("Connected to:", result.scalar())
 
+featured_files_path = (
+    Path(__file__).resolve().parent.parent / "data" / "features"
+)
 
 if __name__ == "__main__":
     test_connection()
