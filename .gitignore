@@ -1,0 +1,38 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# PyCharm / macOS
+.idea/
+.DS_Store
+
+# Large datasets
+data/raw/
+data/ingested/
+data/cleaned_ingested_file/
+data/integrated/
+data/features/
+*.parquet
+*.zip
+
+# Databases and credentials
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+*credentials*
+*secrets*
+
+# Dashboard files
+*.pbix
+*.pbit
+
+# Temporary files
+.ipynb_checkpoints/
+*.log
+data/Dashboard/
